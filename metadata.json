@@ -1,0 +1,6 @@
+{
+  "name": "دارالعلوم رحیمیہ",
+  "description": "دارالعلوم رحیمیہ کا خوبصورت حاضری سسٹم — طلبہ کے نام درج کریں، حاضر اور غیر حاضر دنوں کی کل تعداد اور مکمل ریکارڈ دیکھیں",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
